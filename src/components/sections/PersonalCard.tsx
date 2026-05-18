@@ -76,18 +76,17 @@ export default function PersonalCard() {
           <div className="flex flex-col gap-1.5">
             <Magnetic strength={0.15}>
               <a
-                href="/cv-yuri-loureiro.pdf"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="flex items-center justify-between gap-2 w-full font-mono text-[9px] uppercase tracking-[0.18em] font-bold px-3 py-2.5 rounded-full bg-primary text-primary-foreground hover:bg-primary-hover transition-colors"
+                href={t.about.cv_file}
+                download
+                className="w-full inline-flex items-center justify-between gap-3 px-6 py-3 bg-[#D4F542] text-black font-mono text-xs font-semibold uppercase tracking-wider rounded-full hover:bg-[#c4e532] transition-colors"
               >
-                <span>{c.download_cv}</span>
-                <Download size={11} />
+                {t.about.download_cv}
+                <Download className="w-4 h-4" />
               </a>
             </Magnetic>
             <Magnetic strength={0.12}>
               <a
-                href="#contact"
+                href="/contact"
                 className="flex items-center justify-between gap-2 w-full font-mono text-[9px] uppercase tracking-[0.18em] font-bold px-3 py-2.5 rounded-full border border-border text-foreground hover:bg-card-hover transition-colors"
               >
                 <span>{c.schedule_call}</span>

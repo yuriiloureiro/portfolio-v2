@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import AnchorLink from "./AnchorLink";
 import { useLanguage } from "@/src/context/LanguageContext";
 import LocalTime from "@/src/components/ui/LocalTime";
 import LanguageToggle from "@/src/components/ui/LanguageToggle";
@@ -9,9 +10,9 @@ export default function TopBar() {
   const { t } = useLanguage();
 
   const links = [
-    { href: "#about", label: t.topbar.link_info },
-    { href: "#work", label: t.topbar.link_work },
-    { href: "#contact", label: t.topbar.link_connect },
+    { href: "/#about", label: t.topbar.link_info },
+    { href: "/#work", label: t.topbar.link_work },
+    { href: "/contact", label: t.topbar.link_connect },
   ];
 
   return (
@@ -25,13 +26,13 @@ export default function TopBar() {
         {/* Centro: links */}
         <nav className="flex items-center gap-5 text-muted">
           {links.map((l) => (
-            <Link
+            <AnchorLink
               key={l.href}
               href={l.href}
               className="hover:text-foreground transition-colors whitespace-nowrap"
             >
               {l.label}
-            </Link>
+            </AnchorLink>
           ))}
         </nav>
 

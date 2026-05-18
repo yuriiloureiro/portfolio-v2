@@ -73,9 +73,14 @@ export const metadata: Metadata = {
     },
   },
   icons: {
-    icon: "/favicon.ico",
-    apple: "/apple-touch-icon.png",
+    icon: [
+      { url: "/logo.svg", type: "image/svg+xml" }, // navegadores modernos
+      { url: "/favicon.ico" }, // fallback
+      { url: "/favicon-32x32.png", sizes: "32x32" },
+    ],
+    apple: [{ url: "/apple-touch-icon.png", sizes: "180x180" }],
   },
+  manifest: "/site.webmanifest",
 };
 
 export default function RootLayout({

@@ -109,3 +109,7 @@ body {
 .text-pretty {
   text-wrap: pretty;
 }
+
+html {
+  scroll-behavior: smooth;
+}

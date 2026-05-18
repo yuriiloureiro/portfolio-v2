@@ -60,13 +60,13 @@ export default function Footer() {
 
           <FadeIn delay={0.6}>
             <Magnetic strength={0.3}>
-              <a
-                href="mailto:hello@loureiroyuri.com"
+              <Link
+                href="/contact"
                 className="inline-flex items-center gap-2 font-mono text-xs uppercase tracking-[0.2em] font-bold px-8 py-4 rounded-full bg-primary text-primary-foreground hover:bg-primary-hover transition-colors"
               >
                 {t.footer.cta_button}
                 <ArrowUpRight size={14} />
-              </a>
+              </Link>
             </Magnetic>
           </FadeIn>
         </div>

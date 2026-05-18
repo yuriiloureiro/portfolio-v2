@@ -20,6 +20,7 @@ export async function generateStaticParams() {
 }
 
 // Metadata dinâmica (SEO)
+// Metadata dinâmica (SEO)
 export async function generateMetadata({
   params,
 }: PageProps): Promise<Metadata> {
@@ -27,16 +28,45 @@ export async function generateMetadata({
   const project = getProjectBySlug(slug);
 
   if (!project) {
-    return { title: "Project not found" };
+    return {
+      title: "Project not found — Yuri Loureiro",
+      description: "The project you're looking for was not found.",
+    };
   }
 
+  const title = `${project.title} — Yuri Loureiro`;
+  const description = project.content.en.tagline;
+  const url = `https://www.loureiroyuri.com/work/${slug}`;
+  const image = project.thumb.startsWith("http")
+    ? project.thumb
+    : `https://www.loureiroyuri.com${project.thumb}`;
+
   return {
-    title: `${project.title} — Yuri Loureiro`,
-    description: project.content.en.tagline,
+    title,
+    description,
+    alternates: {
+      canonical: url,
+    },
     openGraph: {
-      title: `${project.title} — Yuri Loureiro`,
-      description: project.content.en.tagline,
-      images: [project.thumb],
+      type: "article",
+      url,
+      title,
+      description,
+      siteName: "Yuri Loureiro",
+      images: [
+        {
+          url: image,
+          width: 1200,
+          height: 630,
+          alt: project.title,
+        },
+      ],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title,
+      description,
+      images: [image],
     },
   };
 }

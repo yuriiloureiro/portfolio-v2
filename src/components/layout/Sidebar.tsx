@@ -1,6 +1,8 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
+import AnchorLink from "./AnchorLink";
 import { Home, FolderGit2, User, Code2, Award, Mail } from "lucide-react";
 import { FaGithub, FaLinkedin } from "react-icons/fa";
 import { useLanguage } from "@/src/context/LanguageContext";
@@ -9,16 +11,11 @@ export default function Sidebar() {
   const { t } = useLanguage();
 
   const items = [
-    { href: "#hero", label: t.nav.home, icon: <Home size={16} /> },
-    { href: "#work", label: t.nav.work, icon: <FolderGit2 size={16} /> },
-    { href: "#about", label: t.nav.about, icon: <User size={16} /> },
-    { href: "#stack", label: t.nav.stack, icon: <Code2 size={16} /> },
-    {
-      href: "#certifications",
-      label: t.nav.certifications,
-      icon: <Award size={16} />,
-    },
-    { href: "#contact", label: t.nav.contact, icon: <Mail size={16} /> },
+    { href: "/#hero", label: t.nav.home, icon: <Home size={16} /> },
+    { href: "/#work", label: t.nav.work, icon: <FolderGit2 size={16} /> },
+    { href: "/#about", label: t.nav.about, icon: <User size={16} /> },
+    { href: "/#stack", label: t.nav.stack, icon: <Code2 size={16} /> },
+    { href: "/contact", label: t.nav.contact, icon: <Mail size={16} /> },
   ];
 
   const socials = [
@@ -40,27 +37,31 @@ export default function Sidebar() {
       <Link
         href="/"
         aria-label="Home"
-        className="group w-8 h-8 mb-6 rounded-md bg-primary/10 border border-primary/30 inline-flex items-center justify-center hover:bg-primary/20 transition-colors"
+        className="group w-8 h-8 mb-6 inline-flex items-center justify-center hover:opacity-80 transition-opacity"
       >
-        <span className="font-mono text-[11px] font-bold text-primary group-hover:scale-110 transition-transform">
-          YL
-        </span>
+        <Image
+          src="/logo.svg"
+          alt="Yuri Loureiro logo"
+          width={32}
+          height={32}
+          className="w-7 h-7 group-hover:scale-110 transition-transform"
+          priority
+        />
       </Link>
 
       {/* Nav icons */}
       <nav className="flex flex-col gap-1 flex-1">
         {items.map((it) => (
-          <Link
+          <AnchorLink
             key={it.href}
             href={it.href}
-            aria-label={it.label}
             className="group relative w-9 h-9 inline-flex items-center justify-center rounded-md text-muted hover:text-foreground hover:bg-card-hover transition-colors"
           >
             {it.icon}
             <span className="absolute left-full ml-3 px-2 py-1 rounded bg-card border border-border text-[10px] font-mono uppercase tracking-[0.15em] text-foreground opacity-0 group-hover:opacity-100 pointer-events-none whitespace-nowrap transition-opacity z-10">
               {it.label}
             </span>
-          </Link>
+          </AnchorLink>
         ))}
       </nav>
 
