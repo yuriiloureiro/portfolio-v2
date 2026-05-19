@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { ArrowUpRight, Mail } from "lucide-react";
 import { FaGithub, FaLinkedin } from "react-icons/fa";
 import { useLanguage } from "@/src/context/LanguageContext";
@@ -9,6 +10,8 @@ import RevealText from "@/src/components/animations/RevealText";
 import FadeIn from "@/src/components/animations/FadeIn";
 
 export default function Footer() {
+  const pathname = usePathname();
+  const isContactPage = pathname === "/contact";
   const { t } = useLanguage();
   const year = new Date().getFullYear();
 
@@ -36,40 +39,42 @@ export default function Footer() {
       className="relative w-full px-6 lg:px-8 pt-24 pb-10 border-t border-border"
     >
       <div className="max-w-7xl mx-auto">
-        {/* CTA grande */}
-        <div className="mb-20">
-          <FadeIn>
-            <p className="font-mono text-xs uppercase tracking-[0.3em] text-primary mb-6">
-              {t.footer.cta_eyebrow}
-            </p>
-          </FadeIn>
+        {/* CTA grande - escondido na página /contact */}
+        {!isContactPage && (
+          <div className="mb-20">
+            <FadeIn>
+              <p className="font-mono text-xs uppercase tracking-[0.3em] text-primary mb-6">
+                {t.footer.cta_eyebrow}
+              </p>
+            </FadeIn>
 
-          <h2 className="font-mono text-4xl md:text-7xl font-bold tracking-tighter text-foreground leading-[1.05] text-balance mb-6 max-w-4xl">
-            <RevealText
-              text={t.footer.cta_title}
-              delayPerChar={0.02}
-              splitBy="word"
-            />
-          </h2>
+            <h2 className="font-mono text-4xl md:text-7xl font-bold tracking-tighter text-foreground leading-[1.05] text-balance mb-6 max-w-4xl">
+              <RevealText
+                text={t.footer.cta_title}
+                delayPerChar={0.02}
+                splitBy="word"
+              />
+            </h2>
 
-          <FadeIn delay={0.4}>
-            <p className="text-muted text-base md:text-lg max-w-2xl leading-relaxed mb-10 text-pretty">
-              {t.footer.cta_subtitle}
-            </p>
-          </FadeIn>
+            <FadeIn delay={0.4}>
+              <p className="text-muted text-base md:text-lg max-w-2xl leading-relaxed mb-10 text-pretty">
+                {t.footer.cta_subtitle}
+              </p>
+            </FadeIn>
 
-          <FadeIn delay={0.6}>
-            <Magnetic strength={0.3}>
-              <Link
-                href="/contact"
-                className="inline-flex items-center gap-2 font-mono text-xs uppercase tracking-[0.2em] font-bold px-8 py-4 rounded-full bg-primary text-primary-foreground hover:bg-primary-hover transition-colors"
-              >
-                {t.footer.cta_button}
-                <ArrowUpRight size={14} />
-              </Link>
-            </Magnetic>
-          </FadeIn>
-        </div>
+            <FadeIn delay={0.6}>
+              <Magnetic strength={0.3}>
+                <Link
+                  href="/contact"
+                  className="inline-flex items-center gap-2 font-mono text-xs uppercase tracking-[0.2em] font-bold px-8 py-4 rounded-full bg-primary text-primary-foreground hover:bg-primary-hover transition-colors"
+                >
+                  {t.footer.cta_button}
+                  <ArrowUpRight size={14} />
+                </Link>
+              </Magnetic>
+            </FadeIn>
+          </div>
+        )}
 
         {/* Grid de info */}
         <div className="grid grid-cols-2 md:grid-cols-4 gap-8 pb-12 border-b border-border">
