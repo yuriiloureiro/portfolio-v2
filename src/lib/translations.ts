@@ -26,17 +26,17 @@ export const translations = {
       greeting: "Olá, sou Yuri",
       role: "Front-end Developer",
       role_secondary: "& UX/UI Designer",
-      title: "Construindo experiências digitais com propósito.",
+      title: "Desenvolvedor Front-end Júnior",
       subtitle:
-        "Desenvolvedor front-end com background em UX/UI Design. Crio interfaces modernas, acessíveis e centradas no usuário usando React, Next.js e TypeScript.",
+        "Crio interfaces com React, Next.js e TypeScript. Sites e lojas virtuais para clientes reais desde 2022.",
       cta_primary: "Ver projetos",
       cta_secondary: "Sobre mim",
       card: {
         eyebrow: "// personal_card",
-        location: "Brasil",
-        location_value: "Remoto · GMT-3",
+        location: "Local",
+        location_value: "Rio · Remoto",
         languages: "Idiomas",
-        languages_value: "PT-BR · EN (B2)",
+        languages_value: "PT · EN · ES",
         status: "Status",
         status_value: "Aberto a oportunidades",
         download_cv: "Baixar CV",
@@ -45,13 +45,13 @@ export const translations = {
       },
       badges: {
         experience: "4+ anos",
-        experience_label: "freelancer WordPress",
-        projects: "30+",
-        projects_label: "clientes atendidos",
-        bootcamp: "Tripleten",
-        bootcamp_label: "bootcamp em curso",
-        design: "Coderhouse",
-        design_label: "certificado UX/UI",
+        experience_label: "dev web freelancer",
+        bootcamp: "Dev Web",
+        bootcamp_label: "TripleTen",
+        design: "UX/UI",
+        design_label: "certificação Coderhouse",
+        languages: "PT · EN",
+        languages_label: "nativo · intermediário",
       },
     },
 
@@ -59,7 +59,7 @@ export const translations = {
       eyebrow: "// featured work",
       title: "Projetos selecionados.",
       subtitle:
-        "Quatro projetos que mostram minha range — de WordPress avançado a Next.js full-stack, sempre com foco em performance e experiência do usuário.",
+        "Projetos em Next.js, React, Node.js e Shopify, com foco em performance e experiência do usuário.",
       view_project: "Ver projeto",
       view_live: "Ver site live",
       view_code: "Ver código",
@@ -84,9 +84,9 @@ export const translations = {
       eyebrow: "// about_me",
       title: "Construindo na web desde 2022.",
       paragraph_1:
-        "Sou desenvolvedor front-end com formação em UX/UI Design. Há 4 anos construo experiências digitais como freelancer, entregando sites WordPress sob medida para mais de 30 clientes — do escopo ao deploy.",
+        "Desenvolvedor front-end com formação em UX/UI Design, freelancer desde 2022 no Rio de Janeiro. Criei sites e lojas virtuais para clientes no Brasil e no exterior, com Next.js, React e Shopify, e concluí em 2026 o programa de Desenvolvimento Web da TripleTen (860 horas), com Node.js, Express e MongoDB.",
       paragraph_2:
-        "Atualmente estou em transição para desenvolvimento front-end moderno com React, Next.js e TypeScript, cursando o bootcamp da Tripleten (formatura em outubro de 2026). Procuro uma posição CLT/PJ onde possa unir minha experiência em design, autonomia de freelancer e novas habilidades em código.",
+        "Busco minha primeira vaga como desenvolvedor front-end júnior, remota ou híbrida no Rio.",
       beyond_label: "Fora do código",
       paragraph_3:
         "Vivo como nômade digital desde 2022 — apaixonado por viver em movimento, conhecer novas culturas e visões de mundo. Natureza, esportes e tecnologia são meus combustíveis diários.",
@@ -104,28 +104,28 @@ export const translations = {
           year: "2022",
           title: "Início como freelancer",
           description:
-            "Comecei a desenvolver sites WordPress sob medida para pequenos negócios e profissionais autônomos.",
+            "Primeiros sites sob medida para pequenos negócios e profissionais autônomos.",
           tag: "Freelance",
         },
         {
           year: "2022",
-          title: "Certificado UX/UI Design",
+          title: "Certificação UX/UI Design",
           description:
-            "Conclusão do curso de UX/UI Design pela Coderhouse, unindo design centrado no usuário ao desenvolvimento.",
+            "Formação em design centrado no usuário pela Coderhouse.",
           tag: "Coderhouse",
         },
         {
-          year: "2025",
-          title: "Bootcamp Web Development",
+          year: "2026",
+          title: "Desenvolvimento Web",
           description:
-            "Início do bootcamp da Tripleten — React, Next.js, TypeScript e desenvolvimento front-end moderno.",
-          tag: "Tripleten",
+            "Programa da TripleTen (860 horas), de janeiro a outubro: React, Node.js, Express e MongoDB.",
+          tag: "TripleTen",
         },
         {
-          year: "2026",
-          title: "Em busca de novos desafios",
+          year: "Dez 2026",
+          title: "Buscando vaga júnior",
           description:
-            "Formatura prevista para outubro. Buscando uma posição CLT/PJ como Front-end Developer.",
+            "Em busca de uma vaga de Desenvolvedor Front-end Júnior.",
           tag: "Now",
           current: true,
         },
@@ -136,14 +136,14 @@ export const translations = {
       eyebrow: "// tech_stack",
       title: "Ferramentas do dia a dia.",
       subtitle:
-        "Stack focada em performance, manutenibilidade e experiência do usuário — do front moderno ao WordPress avançado.",
+        "Do front-end ao back-end e e-commerce, com foco em performance e manutenção simples.",
     },
 
     contact: {
       eyebrow: "// contact",
       title: "Vamos construir algo juntos.",
       subtitle:
-        "Aberto a oportunidades como Front-end Developer (CLT/PJ) e projetos freelance. Geralmente respondo em até 24h.",
+        "Aberto a vagas de Desenvolvedor Front-end Júnior e projetos freelance. Geralmente respondo em até 24h.",
       form: {
         name_label: "Nome",
         name_placeholder: "Seu nome",
@@ -186,7 +186,7 @@ export const translations = {
       cta_eyebrow: "// próximo passo",
       cta_title: "Vamos construir algo juntos.",
       cta_subtitle:
-        "Aberto a oportunidades como Front-end Developer (CLT/PJ) e projetos freelance.",
+        "Aberto a vagas de Desenvolvedor Front-end Júnior e projetos freelance.",
       cta_button: "Iniciar conversa",
       email_label: "Email",
       location_label: "Localização",
@@ -223,17 +223,17 @@ export const translations = {
       greeting: "Hi, I'm Yuri",
       role: "Front-end Developer",
       role_secondary: "& UX/UI Designer",
-      title: "Building digital experiences with purpose.",
+      title: "Junior Front-end Developer",
       subtitle:
-        "Front-end developer with a UX/UI Design background. I build modern, accessible and user-centered interfaces with React, Next.js and TypeScript.",
+        "I build interfaces with React, Next.js and TypeScript. Websites and online stores for real clients since 2022.",
       cta_primary: "View projects",
       cta_secondary: "About me",
       card: {
         eyebrow: "// personal_card",
         location: "Location",
-        location_value: "Remote · GMT-3",
+        location_value: "Rio · Remote",
         languages: "Languages",
-        languages_value: "PT-BR · EN (B2)",
+        languages_value: "PT · EN · ES",
         status: "Status",
         status_value: "Open to opportunities",
         download_cv: "Download CV",
@@ -242,13 +242,13 @@ export const translations = {
       },
       badges: {
         experience: "4+ years",
-        experience_label: "WordPress freelancer",
-        projects: "30+",
-        projects_label: "clients delivered",
-        bootcamp: "Tripleten",
-        bootcamp_label: "bootcamp in progress",
-        design: "Coderhouse",
-        design_label: "UX/UI certified",
+        experience_label: "web dev freelancer",
+        bootcamp: "Web Dev",
+        bootcamp_label: "TripleTen",
+        design: "UX/UI",
+        design_label: "Coderhouse certificate",
+        languages: "PT · EN",
+        languages_label: "native · intermediate",
       },
     },
 
@@ -256,7 +256,7 @@ export const translations = {
       eyebrow: "// featured work",
       title: "Selected projects.",
       subtitle:
-        "Four projects that showcase my range — from advanced WordPress to full-stack Next.js, always focused on performance and user experience.",
+        "Projects built with Next.js, React, Node.js and Shopify, focused on performance and user experience.",
       view_project: "View project",
       view_live: "View live site",
       view_code: "View code",
@@ -281,9 +281,9 @@ export const translations = {
       eyebrow: "// about_me",
       title: "Building for the web since 2022.",
       paragraph_1:
-        "I'm a front-end developer with a background in UX/UI Design. For the past 4 years I've been building digital experiences as a freelancer, delivering custom WordPress sites to 30+ clients — from scope to deploy.",
+        "Front-end developer with a UX/UI Design background, freelancing since 2022 from Rio de Janeiro. I have built websites and online stores for clients in Brazil and abroad with Next.js, React and Shopify, and in 2026 I completed TripleTen's Web Development program (860 hours), covering Node.js, Express and MongoDB.",
       paragraph_2:
-        "I'm now transitioning to modern front-end with React, Next.js and TypeScript, currently taking Tripleten's Web Development bootcamp (graduating October 2026). I'm looking for a full-time/contract role where I can combine design experience, freelance autonomy and new coding skills.",
+        "I'm looking for my first Junior Front-end Developer role, remote or hybrid in Rio.",
       beyond_label: "Beyond code",
       paragraph_3:
         "I've been living as a digital nomad since 2022 — passionate about life in motion, new cultures and worldviews. Nature, sports and technology are my daily fuel.",
@@ -301,28 +301,26 @@ export const translations = {
           year: "2022",
           title: "Started as a freelancer",
           description:
-            "Began developing custom WordPress sites for small businesses and independent professionals.",
+            "First custom websites for small businesses and independent professionals.",
           tag: "Freelance",
         },
         {
           year: "2022",
-          title: "UX/UI Design Certificate",
-          description:
-            "Completed the UX/UI Design course at Coderhouse, bridging user-centered design with development.",
+          title: "UX/UI Design certificate",
+          description: "User-centered design training at Coderhouse.",
           tag: "Coderhouse",
         },
         {
-          year: "2025",
-          title: "Web Development Bootcamp",
+          year: "2026",
+          title: "Web Development",
           description:
-            "Started Tripleten's bootcamp — React, Next.js, TypeScript and modern front-end development.",
-          tag: "Tripleten",
+            "TripleTen's 860-hour program, January to October: React, Node.js, Express and MongoDB.",
+          tag: "TripleTen",
         },
         {
-          year: "2026",
-          title: "Looking for the next chapter",
-          description:
-            "Graduating in October. Looking for a full-time/contract Front-end Developer role.",
+          year: "Dec 2026",
+          title: "Looking for a junior role",
+          description: "Looking for a Junior Front-end Developer position.",
           tag: "Now",
           current: true,
         },
@@ -333,14 +331,14 @@ export const translations = {
       eyebrow: "// tech_stack",
       title: "Daily-driver toolkit.",
       subtitle:
-        "Stack focused on performance, maintainability and user experience — from modern front-end to advanced WordPress.",
+        "From front end to back end and e-commerce, focused on performance and maintainability.",
     },
 
     contact: {
       eyebrow: "// contact",
       title: "Let's build something together.",
       subtitle:
-        "Open to Front-end Developer roles (full-time/contract) and freelance projects. I usually reply within 24h.",
+        "Open to Junior Front-end Developer roles and freelance projects. I usually reply within 24h.",
       form: {
         name_label: "Name",
         name_placeholder: "Your name",
@@ -382,7 +380,7 @@ export const translations = {
       cta_eyebrow: "// next step",
       cta_title: "Let's build something together.",
       cta_subtitle:
-        "Open to Front-end Developer roles (full-time/contract) and freelance projects.",
+        "Open to Junior Front-end Developer roles and freelance projects.",
       cta_button: "Start a conversation",
       email_label: "Email",
       location_label: "Location",

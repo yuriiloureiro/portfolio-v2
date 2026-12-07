@@ -23,11 +23,11 @@ const inter = Inter({
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.loureiroyuri.com"),
   title: {
-    default: "Yuri Loureiro — Front-end Developer",
+    default: "Yuri Loureiro — Junior Front-end Developer",
     template: "%s | Yuri Loureiro",
   },
   description:
-    "Front-end developer with a UX/UI background, building modern, accessible and user-centered web products with React, Next.js and TypeScript.",
+    "Junior front-end developer with a UX/UI background. I build interfaces with React, Next.js and TypeScript.",
   keywords: [
     "Front-end Developer",
     "React Developer",
@@ -44,22 +44,23 @@ export const metadata: Metadata = {
     alternateLocale: "en_US",
     url: "https://www.loureiroyuri.com",
     siteName: "Yuri Loureiro",
-    title: "Yuri Loureiro — Front-end Developer",
+    title: "Yuri Loureiro — Junior Front-end Developer",
     description:
-      "Front-end developer with a UX/UI background, building modern web products with React, Next.js and TypeScript.",
+      "Junior front-end developer with a UX/UI background. I build interfaces with React, Next.js and TypeScript.",
     images: [
       {
         url: "/og-image.png",
         width: 1200,
         height: 630,
-        alt: "Yuri Loureiro — Front-end Developer",
+        alt: "Yuri Loureiro — Junior Front-end Developer",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Yuri Loureiro — Front-end Developer",
-    description: "Front-end developer with a UX/UI background.",
+    title: "Yuri Loureiro — Junior Front-end Developer",
+    description:
+      "Junior front-end developer with a UX/UI background. I build interfaces with React, Next.js and TypeScript.",
     images: ["/og-image.png"],
   },
   robots: {

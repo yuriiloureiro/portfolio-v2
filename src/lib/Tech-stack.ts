@@ -1,4 +1,4 @@
-export type TechCategory = "frontend" | "tools" | "cms" | "design";
+export type TechCategory = "frontend" | "tools" | "backend" | "cms" | "design";
 
 export interface Tech {
   name: string;
@@ -25,6 +25,27 @@ export const techStack: TechGroup[] = [
       { name: "CSS3", icon: "css3", color: "#1572B6" },
       { name: "Tailwind CSS", icon: "tailwindcss", color: "#06B6D4" },
       { name: "Framer Motion", icon: "framer", color: "#0055FF" },
+      { name: "next-intl", icon: "ui", color: "#D4F542" },
+    ],
+  },
+  {
+    category: "backend",
+    label: { pt: "Backend", en: "Backend" },
+    items: [
+      { name: "Node.js", icon: "nodedotjs", color: "#5FA04E" },
+      { name: "Express", icon: "express", color: "#FFFFFF" },
+      { name: "MongoDB", icon: "mongodb", color: "#47A248" },
+      { name: "PHP", icon: "php", color: "#777BB4" },
+      { name: "MySQL", icon: "mysql", color: "#4479A1" },
+      { name: "Resend", icon: "resend", color: "#FFFFFF" },
+    ],
+  },
+  {
+    category: "cms",
+    label: { pt: "CMS & E-commerce", en: "CMS & E-commerce" },
+    items: [
+      { name: "Shopify", icon: "shopify", color: "#7AB55C" },
+      { name: "WordPress", icon: "wordpress", color: "#21759B" },
     ],
   },
   {
@@ -36,16 +57,6 @@ export const techStack: TechGroup[] = [
       { name: "VS Code", icon: "vscodium", color: "#007ACC" },
       { name: "Vercel", icon: "vercel", color: "#FFFFFF" },
       { name: "npm", icon: "npm", color: "#CB3837" },
-    ],
-  },
-  {
-    category: "cms",
-    label: { pt: "CMS & Backend", en: "CMS & Backend" },
-    items: [
-      { name: "WordPress", icon: "wordpress", color: "#21759B" },
-      { name: "PHP", icon: "php", color: "#777BB4" },
-      { name: "MySQL", icon: "mysql", color: "#4479A1" },
-      { name: "Resend", icon: "resend", color: "#FFFFFF" },
     ],
   },
   {

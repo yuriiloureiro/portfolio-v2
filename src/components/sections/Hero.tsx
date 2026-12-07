@@ -14,9 +14,9 @@ export default function Hero() {
 
   const badges = [
     { value: b.experience, label: b.experience_label },
-    { value: b.projects, label: b.projects_label },
     { value: b.bootcamp, label: b.bootcamp_label },
     { value: b.design, label: b.design_label },
+    { value: b.languages, label: b.languages_label },
   ];
 
   return (
