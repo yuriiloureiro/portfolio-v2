@@ -37,7 +37,7 @@ export const projects: Project[] = [
     thumb: "/work/scaramuzzi.webp",
     accentColor: "#C9A66B",
     featured: true,
-    order: 1,
+    order: 3,
     content: {
       pt: {
         tagline: "Reengenharia premium para o mercado imobiliário do Rio.",
@@ -67,7 +67,7 @@ export const projects: Project[] = [
     thumb: "/work/caixinha-2026.webp",
     accentColor: "#D4F542",
     featured: true,
-    order: 2,
+    order: 4,
     content: {
       pt: {
         tagline: "Dashboard full-stack de economia coletiva familiar.",
@@ -86,68 +86,72 @@ export const projects: Project[] = [
     },
   },
   {
-    slug: "maiara-martins",
-    title: "Dra. Maiara Martins",
-    client: "Maiara Martins Psi",
-    type: "landing",
-    year: 2025,
-    stack: ["Next.js", "TypeScript", "Tailwind CSS", "Framer Motion", "Vercel"],
-    liveUrl: "https://site-dra-maiara.vercel.app/",
-    repoUrl: "https://github.com/yuriiloureiro/site-dra-maiara",
-    thumb: "/work/maiara-martins.webp",
-    accentColor: "#A78BFA",
+    slug: "folego",
+    title: "Fôlego",
+    client: "Projeto autoral",
+    type: "ecommerce",
+    year: 2026,
+    stack: [
+      "Next.js 16",
+      "TypeScript",
+      "Tailwind CSS",
+      "Shopify Storefront API",
+      "Customer Account API",
+      "Vercel",
+    ],
+    liveUrl: "https://folego.studiosaimiri.com",
+    repoUrl: "https://github.com/yuriiloureiro/folego",
+    thumb: "/work/folego.webp",
+    accentColor: "#FF5A1F",
     featured: true,
-    order: 3,
+    order: 1,
     content: {
       pt: {
-        tagline: "Landing de conversão para neuropsicologia clínica.",
+        tagline:
+          "E-commerce headless com Next.js e Shopify, do catálogo à conta do cliente.",
         challenge:
-          "O desafio central foi transpor a autoridade acadêmica e a experiência clínica da Dra. Maiara para o ambiente digital. Era necessário criar uma interface que equilibrasse o acolhimento psicológico (essencial para pacientes em busca de ajuda) com o profissionalismo técnico da neuropsicologia, garantindo que a jornada do usuário fosse intuitiva e gerasse confiança imediata para o agendamento.",
+          "Mostrar como uma loja moderna pode ter design editorial próprio sem abrir mão de performance, segurança e acessibilidade. A marca é fictícia, criada para este portfólio, com pagamentos em modo de teste.",
         solution:
-          "Desenvolvi uma plataforma de alta performance utilizando Next.js, focada em uma experiência clean e minimalista. A solução incluiu a reestruturação completa do conteúdo (copywriting) para uma linguagem mais acessível, a implementação de seções estratégicas de benefícios e diagnósticos, e a integração de um fluxo de conversão direta via WhatsApp, reduzindo a fricção entre o interesse do paciente e o primeiro contato clínico.",
+          "Desenvolvi o front-end em Next.js integrado às APIs da Shopify: catálogo, busca, carrinho, checkout e área do cliente com login OAuth, pedidos e endereços. Os tokens ficam em cookies httpOnly. No PageSpeed (dezembro de 2026): 95 em performance no mobile, 99 no desktop e 100 em acessibilidade, boas práticas e SEO.",
       },
       en: {
-        tagline: "Conversion-driven landing page for clinical neuropsychology.",
+        tagline:
+          "Headless e-commerce with Next.js and Shopify, from catalog to customer account.",
         challenge:
-          "Translate Dr. Maiara's academic authority and clinical experience into a digital environment. The interface had to balance psychological warmth (essential for patients seeking help) with the technical professionalism of neuropsychology, building immediate trust for booking.",
+          "Show that a modern store can have a distinctive editorial design without giving up performance, security or accessibility. The brand is fictional, created for this portfolio, with payments in test mode.",
         solution:
-          "I built a high-performance platform with Next.js, focused on a clean and minimal experience. It included a full content restructuring (copywriting) for a more accessible tone, strategic benefit/diagnosis sections and a direct WhatsApp conversion flow that reduces friction between interest and the first clinical contact.",
+          "I built the front end in Next.js on top of Shopify's APIs: catalog, search, cart, checkout and a customer area with OAuth sign-in, orders and addresses. Tokens live in httpOnly cookies. PageSpeed (December 2026): 95 performance on mobile, 99 on desktop, and 100 in accessibility, best practices and SEO.",
       },
     },
   },
   {
-    slug: "auramax",
-    title: "Auramax",
-    client: "Auramax Audio",
-    type: "landing",
-    year: 2024,
-    stack: [
-      "WordPress 6.4+",
-      "Elementor Pro",
-      "Custom JS",
-      "Advanced CSS",
-      "PHP",
-    ],
-    liveUrl: "https://auramax.loureiroyuri.com.br/",
-    repoUrl: "https://github.com/yuriiloureiro/auramax-landingpage",
-    thumb: "/work/auramax.webp",
-    accentColor: "#F97316",
+    slug: "news-explorer",
+    title: "News Explorer",
+    client: "TripleTen (projeto final)",
+    type: "webapp",
+    year: 2026,
+    stack: ["React", "Node.js", "Express", "MongoDB", "JWT", "Vite"],
+    liveUrl: "https://news-explorer-frontend-gamma.vercel.app/",
+    repoUrl: "https://github.com/yuriiloureiro/news-explorer-frontend",
+    thumb: "/work/news-explorer.webp",
+    accentColor: "#2F71E5",
     featured: true,
-    order: 4,
+    order: 2,
     content: {
       pt: {
-        tagline: "Landing premium de produto com WordPress + custom code.",
+        tagline:
+          "Aplicação full stack para buscar, salvar e organizar notícias.",
         challenge:
-          "Criar uma landing page de produto premium que transmita qualidade sonora através de design visual, sem possibilidade de teste físico. Desafio adicional: replicar animações complexas de Framer usando stack WordPress tradicional.",
+          "Construir uma aplicação completa, do front-end à API, em que cada usuário pesquisa notícias por palavra-chave e guarda os artigos na própria conta com segurança.",
         solution:
-          "Arquitetura híbrida WordPress com custom code otimizado. Destaque para: animações CSS keyframes customizadas, JavaScript para interações complexas (sticky header com blur, smooth scroll, carrosséis infinitos) e otimização mobile-first com tratamento específico de viewport.",
+          "Criei a interface em React, responsiva e com rota protegida, e uma API própria em Node.js, Express e MongoDB, com autenticação JWT, senhas em hash, validação de dados, tratamento central de erros e logs. Front-end na Vercel e API no Render.",
       },
       en: {
-        tagline: "Premium product landing built with WordPress + custom code.",
+        tagline: "Full-stack app to search, save and organize news.",
         challenge:
-          "Create a premium product landing page that conveys sound quality through visual design alone — with no physical demo. Additional challenge: replicate complex Framer-style animations using a traditional WordPress stack.",
+          "Build a complete application, from front end to API, where each user searches news by keyword and securely keeps articles in their own account.",
         solution:
-          "Hybrid WordPress architecture with optimized custom code. Highlights: custom CSS keyframe animations, JavaScript for complex interactions (blurred sticky header, smooth scroll, infinite carousels) and mobile-first optimization with specific viewport handling.",
+          "I built a responsive React interface with a protected route, plus my own API with Node.js, Express and MongoDB, featuring JWT authentication, hashed passwords, data validation, centralized error handling and logging. Front end on Vercel, API on Render.",
       },
     },
   },
